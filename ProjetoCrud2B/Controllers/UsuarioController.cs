@@ -28,7 +28,8 @@ namespace ProjetoCrud2B.Controllers
 
             if( usuario != null && usuario.Senha == senha)
             {
-                return RedirectToAction("ListarProduto", "Produto");
+                //return RedirectToAction("ListarProduto", "Produto");
+                return RedirectToAction("ListarProduto","Produto");
             }
             ModelState.AddModelError("", "Email e Senha Invalidos");
             return View();

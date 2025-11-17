@@ -27,7 +27,7 @@ namespace ProjetoCrud2B.Repositorio
                     {
                         usuario = new Usuario
                         {
-                            id = Convert.ToInt32(dr["Id"]),
+                            Id = Convert.ToInt32(dr["Id"]),
                             Nome = dr["Nome"].ToString(),
                             Email = dr["Email"].ToString(),
                             Senha = dr["Senha"].ToString(),
